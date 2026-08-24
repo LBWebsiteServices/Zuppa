@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Zuppa | Italian Sandwich Shop &amp; Soups &mdash; Amherst, NY</title>
+<meta name="description" content="Zuppa — a neighborhood Italian sandwich shop in Amherst, NY. Housemade soups, fresh-baked rolls, hero sandwiches, and daily desserts.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=Karla:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <!-- ============ NAV ============ -->
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <span class="brand">Zuppa</span>
+      <nav class="nav-links">
+        <a href="#menu">Menu</a>
+        <a href="#gallery">Gallery</a>
+        <a href="#about">About</a>
+        <a href="#visit">Visit</a>
+      </nav>
+      <button class="menu-toggle" id="menuToggle" aria-label="Open menu" aria-controls="mobileNav" aria-expanded="false">
+        <span class="bar"></span>
+        <span class="bar"></span>
+        <span class="bar"></span>
+      </button>
+    </div>
+  </header>
+
+  <!-- Slide-in mobile nav (shown under ~860px, where the top nav links hide) -->
+  <div class="nav-overlay" id="navOverlay"></div>
+  <nav class="mobile-nav" id="mobileNav" aria-hidden="true">
+    <button class="mobile-nav-close" id="mobileNavClose" aria-label="Close menu">&times;</button>
+    <a href="#menu">Menu</a>
+    <a href="#gallery">Gallery</a>
+    <a href="#about">About</a>
+    <a href="#visit">Visit</a>
+    <a href="tel:7165643400" class="mobile-nav-cta">Call &middot; (716) 564-3400</a>
+  </nav>
+
+  <!-- ============ HERO ============ -->
+  <!-- Replace the background-image URL in styles.css (.hero) with your own photo of the shop or a dish,
+       e.g. images/hero.jpg -->
+  <section class="hero">
+    <div class="hero-content">
+      <p class="eyebrow">Amherst, New York</p>
+      <h1>Zuppa</h1>
+      <p class="hero-sub">Housemade soups, fresh-baked rolls, and hero sandwiches built the old way — takeout only, worth the trip.</p>
+      <a href="tel:7165643400" class="btn">Call to Order &middot; (716) 564-3400</a>
+    </div>
+  </section>
+
+  <!-- ============ GALLERY ============ -->
+  <!-- Each .gallery-box is a spaced-out frame for one photo.
+       Swap the <div class="img-placeholder"> for <img src="images/your-photo.jpg" alt="..."> -->
+  <section class="gallery" id="gallery">
+    <div class="wrap">
+      <p class="section-label">Around the Shop</p>
+      <h2>A Few Favorites</h2>
+
+      <div class="gallery-grid">
+        <div class="gallery-box reveal">
+          <div class="img-placeholder">Add Photo</div>
+          <p class="caption">The Muffuletta</p>
+        </div>
+        <div class="gallery-box reveal">
+          <div class="img-placeholder">Add Photo</div>
+          <p class="caption">Fresh-Baked Rolls</p>
+        </div>
+        <div class="gallery-box reveal">
+          <div class="img-placeholder">Add Photo</div>
+          <p class="caption">Soup of the Day</p>
+        </div>
+        <div class="gallery-box reveal">
+          <div class="img-placeholder">Add Photo</div>
+          <p class="caption">The Super Hero</p>
+        </div>
+        <div class="gallery-box reveal">
+          <div class="img-placeholder">Add Photo</div>
+          <p class="caption">Fresh Desserts</p>
+        </div>
+        <div class="gallery-box reveal">
+          <div class="img-placeholder">Add Photo</div>
+          <p class="caption">Inside Zuppa</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ ABOUT / DESCRIPTION ============ -->
+  <section class="about" id="about">
+    <div class="wrap about-inner">
+      <div class="about-text reveal">
+        <p class="section-label">Our Story</p>
+        <h2>A Neighborhood Italian Sandwich Shop</h2>
+        <p>
+          Zuppa has been a lunchtime staple in Amherst for years, known for
+          hero sandwiches built on rolls baked fresh in-house and soups made
+          from scratch every day. The muffuletta is the sandwich people talk
+          about most — big enough for two — but the daily soup, served with
+          warm bread, has just as loyal a following.
+        </p>
+        <p>
+          Local offices order from Zuppa regularly for catering, and it's
+          easy to see why: quality ingredients, quick service, and a menu
+          that doesn't cut corners. Takeout only, so call ahead and it'll
+          be ready when you arrive.
+        </p>
+      </div>
+      <div class="about-image reveal">
+        <div class="img-placeholder">Add Photo</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ MENU ============ -->
+  <!-- Pulled from a public menu listing — confirm current items and pricing with Zuppa before publishing. -->
+  <section class="menu" id="menu">
+    <div class="wrap">
+      <p class="section-label">On the Menu</p>
+      <h2>A Taste of What We Serve</h2>
+
+      <div class="menu-columns">
+        <div class="menu-col reveal">
+          <h3>Soups</h3>
+          <p class="menu-note">Served with a fresh-baked roll</p>
+          <ul class="menu-list">
+            <li><span>Chicken Noodle</span><span class="price">$4.60</span></li>
+            <li><span>Cream of Broccoli</span><span class="price">$4.60</span></li>
+            <li><span>Pasta e Fagioli</span><span class="price">$4.60</span></li>
+            <li><span>Split Pea</span><span class="price">$4.60</span></li>
+            <li><span>Minestrone</span><span class="price">$4.60</span></li>
+            <li><span>Mushroom Barley</span><span class="price">$4.60</span></li>
+          </ul>
+
+          <h3>Salads</h3>
+          <p class="menu-note">Served with homemade rolls</p>
+          <ul class="menu-list">
+            <li><span>House</span><span class="price">$5.60</span></li>
+            <li><span>House with Gorgonzola</span><span class="price">$6.25</span></li>
+            <li><span>Caesar</span><span class="price">$5.60</span></li>
+            <li><span>Julienne</span><span class="price">$7.25</span></li>
+            <li><span>Antipasto</span><span class="price">$7.25</span></li>
+            <li><span>Tuna (White Albacore)</span><span class="price">$8.25</span></li>
+          </ul>
+        </div>
+
+        <div class="menu-col reveal">
+          <h3>Hero Sandwiches</h3>
+          <p class="menu-note">On our 11&Prime; Italian hero roll (large) or round roll (small)</p>
+          <ul class="menu-list">
+            <li><span>Melted Cheese</span><span class="price">$4.95&ndash;$7.50</span></li>
+            <li><span>Ham</span><span class="price">$4.95&ndash;$7.95</span></li>
+            <li><span>Turkey</span><span class="price">$4.95&ndash;$7.95</span></li>
+            <li><span>BLT</span><span class="price">$4.95&ndash;$8.25</span></li>
+            <li><span>Tuna (White Albacore)</span><span class="price">$5.50&ndash;$8.95</span></li>
+            <li><span>Bacon &amp; Turkey Club</span><span class="price">$5.50&ndash;$8.95</span></li>
+            <li><span>Baked Chicken</span><span class="price">$5.50&ndash;$8.95</span></li>
+          </ul>
+        </div>
+
+        <div class="menu-col reveal">
+          <h3>Specialty Sandwiches</h3>
+          <p class="menu-note">Larger, house-favorite builds</p>
+          <ul class="menu-list">
+            <li><span>Italian American Beef</span><span class="price">$5.95&ndash;$9.75</span></li>
+            <li><span>Assorted Cold Cut</span><span class="price">$5.50&ndash;$8.95</span></li>
+            <li><span>Super Hero</span><span class="price">$6.50&ndash;$10.95</span></li>
+            <li><span>Muffuletta</span><span class="price">$6.75&ndash;$12.75</span></li>
+            <li><span>Veggie Burger</span><span class="price">$4.95&ndash;$7.50</span></li>
+          </ul>
+
+          <h3>Desserts</h3>
+          <p class="menu-note">Made fresh, daily</p>
+          <ul class="menu-list menu-list-note">
+            <li>Ask what's on the counter today</li>
+          </ul>
+        </div>
+      </div>
+      <p class="menu-disclaimer">Menu and pricing shown are from a public listing and may be out of date — confirm current items and prices with Zuppa directly.</p>
+    </div>
+  </section>
+
+  <!-- ============ VISIT / CONTACT ============ -->
+  <section class="visit" id="visit">
+    <div class="wrap visit-inner">
+      <div class="reveal">
+        <p class="section-label">Visit Us</p>
+        <h2>Stop In or Call Ahead</h2>
+        <ul class="details">
+          <li><strong>Address</strong><br>3040 Sweet Home Rd, Amherst, NY 14228</li>
+          <li><strong>Hours</strong><br>Monday&ndash;Friday, 8:00 AM &ndash; 2:30 PM<br>Closed Saturday &amp; Sunday</li>
+          <li><strong>Phone</strong><br>(716) 564-3400</li>
+          <li><strong>Ordering</strong><br>Takeout only &mdash; call ahead for pickup or catering</li>
+        </ul>
+        <a href="tel:7165643400" class="btn btn-outline">Call to Order</a>
+      </div>
+    </div>
+  </section>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <p>&copy; <span id="year"></span> Zuppa. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
